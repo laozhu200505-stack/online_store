@@ -1,6 +1,7 @@
 {
   "name": "online_store",
   "version": "0.1.0",
+  "author": "laozhu200505@gmai.com",
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
